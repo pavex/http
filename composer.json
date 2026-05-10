@@ -1,0 +1,39 @@
+{
+    "name": "pavex/http",
+    "description": "HTTP request, response and session. PHP 8.0+.",
+    "type": "library",
+    "version": "3.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Pavel Machacek",
+            "email": "pavex@ines.cz"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "pavex/url": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../url"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Pavex\\Http\\": "src/Http/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pavex\\Http\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --colors=always"
+    }
+}
